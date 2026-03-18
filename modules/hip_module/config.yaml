@@ -1,0 +1,25 @@
+module_name: "hip_dysplasia"
+version: "1.0.0"
+weights_path: "modules/hip_module/weights/hip_keypoints_model.pth"
+
+normal_values:
+  acetabular_angle:
+    min: 15
+    max: 30
+    unit: "градусы"
+  head_position:
+    normal_quadrant: "нижне-внутренний"
+  shenton_line:
+    normal: "непрерывна"
+
+classification_thresholds:
+  acetabular_angle_warning: 25
+  acetabular_angle_critical: 30
+
+colors:
+  normal: [0, 255, 0]
+  warning: [255, 255, 0]
+  pathological: [255, 0, 0]
+  landmarks: [255, 0, 0]
+  lines: [0, 255, 0]
+  text: [255, 255, 255]

@@ -1,0 +1,20 @@
+﻿@"
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build
+build/
+dist/
+*.pkg
+*.exe
+*.toc
+
+# IDE
+.vscode/
+.idea/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
